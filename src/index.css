@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+body{
+  font-family: "Stack Sans Text", sans-serif;
+  background-color: black;
+  color: white;
+}
+
+.active{
+  background-image: linear-gradient(to right, #FF5F00, #F64B00);
+  color: white;
+}
